@@ -1,16 +1,25 @@
-## Hi there 👋
+# 👋 Olá! Eu sou o Eduardo Zen
 
-<!--
-**epzen99/epzen99** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Atualmente curso **Engenharia Elétrica** e, recentemente, iniciei também o curso de **Análise e Desenvolvimento de Sistemas (ADS)**.
 
-Here are some ideas to get you started:
+💼 Minha trajetória profissional é voltada para **projetos elétricos**, com experiência em instalações industriais, usinas de etanol e sistemas hospitalares. Agora, estou expandindo meus conhecimentos para a área de **tecnologia**, com foco em **programação, desenvolvimento web e sistemas digitais**.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🌱 **Atualmente estou aprendendo:**
+
+- Fundamentos de programação e lógica (algoritmos)
+- Desenvolvimento front-end (HTML, CSS, JavaScript)
+- Modelagem de banco de dados
+- Pensamento computacional
+- Design e comunicação visual
+
+📌 **Meus objetivos aqui no GitHub:**
+
+- Registrar minha evolução como desenvolvedor
+- Compartilhar projetos, estudos e anotações
+- Construir um portfólio que integre engenharia e tecnologia
+
+📫 **Conecte-se comigo no [LinkedIn](https://www.linkedin.com/in/epzen99)**
+
+---
+
+⚡ **Curiosidade:** Acredito que a integração entre **engenharia** e **tecnologia da informação** será cada vez mais essencial — e estou animado para fazer parte dessa evolução!
